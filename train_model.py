@@ -6,6 +6,8 @@ import pickle
 data = pd.read_csv("dataset/price_paid_records.csv")
 # Take sample (1000 rows)
 data_sample = data.sample(1000, random_state=42)
+# Save sample as new CSV
+data_sample.to_csv("dataset/price_paid_records_sample.csv", index=False)
 # Check data
 print(data_sample.head())
 print(data_sample.columns)
